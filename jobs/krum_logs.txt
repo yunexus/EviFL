@@ -1,0 +1,33 @@
+# Krum reruns that only add the selection log (Fig. 4, Table S19); final Dice bitwise equal to the runs in main_*.txt
+# Format: job name<TAB>command (run from the repository root); see scripts/sched.py.
+
+# L-E08K: 20 runs
+L-E08K_S0_krum_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S0 --method krum --seed 0
+L-E08K_S0_krum_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S0 --method krum --seed 1
+L-E08K_S0_krum_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S0 --method krum --seed 2
+L-E08K_S0_krum_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S0 --method krum --seed 3
+L-E08K_S0_krum_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S0 --method krum --seed 4
+L-E08K_S1_krum_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S1 --method krum --seed 0
+L-E08K_S1_krum_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S1 --method krum --seed 1
+L-E08K_S1_krum_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S1 --method krum --seed 2
+L-E08K_S1_krum_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S1 --method krum --seed 3
+L-E08K_S1_krum_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S1 --method krum --seed 4
+L-E08K_S2_krum_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S2 --method krum --seed 0
+L-E08K_S2_krum_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S2 --method krum --seed 1
+L-E08K_S2_krum_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S2 --method krum --seed 2
+L-E08K_S2_krum_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S2 --method krum --seed 3
+L-E08K_S2_krum_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S2 --method krum --seed 4
+L-E08K_S6b_krum_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S6b --method krum --seed 0
+L-E08K_S6b_krum_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S6b --method krum --seed 1
+L-E08K_S6b_krum_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S6b --method krum --seed 2
+L-E08K_S6b_krum_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S6b --method krum --seed 3
+L-E08K_S6b_krum_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E08K --scenario S6b --method krum --seed 4
+
+# B-E08K: 7 runs
+B-E08K_BR1_krum_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E08K --scenario BR1 --method krum --seed 0
+B-E08K_BR2_krum_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E08K --scenario BR2 --method krum --seed 0
+B-E08K_BR3_krum_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E08K --scenario BR3 --method krum --seed 0
+B-E08K_BS1L_krum_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E08K --scenario BS1L --method krum --seed 0
+B-E08K_BS1S_krum_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E08K --scenario BS1S --method krum --seed 0
+B-E08K_BS2_krum_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E08K --scenario BS2 --method krum --seed 0
+B-E08K_S0_krum_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E08K --scenario S0 --method krum --seed 0

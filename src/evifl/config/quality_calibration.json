@@ -1,0 +1,43 @@
+{
+  "description": "Reference range of the auditor's quality scoring (calibration set: reference set, frozen)",
+  "qsize": 128,
+  "calib_seed": 2026,
+  "calib_set": "clean",
+  "calibration_patients": {
+    "CS": [
+      "TCGA_CS_5396",
+      "TCGA_CS_6668"
+    ],
+    "DU": [
+      "TCGA_DU_6399",
+      "TCGA_DU_A5TS",
+      "TCGA_DU_A5TU"
+    ],
+    "FG": [
+      "TCGA_FG_8189"
+    ],
+    "HT": [
+      "TCGA_HT_7680",
+      "TCGA_HT_7855",
+      "TCGA_HT_7881"
+    ]
+  },
+  "excluded_natural_missing": [
+    "TCGA_DU_7013"
+  ],
+  "bounds": {
+    "b_lo": 0.08425221195927371,
+    "b_hi": 0.0988337138695451,
+    "c_lo": 0.011441227401086346,
+    "sc_lo": 0.05890350963815877,
+    "ns_hi": 0.6392145251879418
+  },
+  "se_at_cq_ref": {
+    "b": 0.004951849992761752,
+    "c": 0.0010371124909646413,
+    "sc": 0.002570333644840583,
+    "ns": 0.017286787781817428
+  },
+  "cq_ref": 50,
+  "tol_k": 2.0
+}

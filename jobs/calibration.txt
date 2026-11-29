@@ -1,0 +1,16 @@
+# Attack-free calibration runs of the rule thresholds (src/evifl/tools/calibrate_rules.py); the frozen thresholds are shipped in src/evifl/config
+# Format: job name<TAB>command (run from the repository root); see scripts/sched.py.
+
+# calib: 5 runs
+calib_S0_check_v2_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp calib --scenario S0 --method check_v2 --seed 0
+calib_S0_check_v2_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp calib --scenario S0 --method check_v2 --seed 1
+calib_S0_check_v2_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp calib --scenario S0 --method check_v2 --seed 2
+calib_S0_check_v2_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp calib --scenario S0 --method check_v2 --seed 3
+calib_S0_check_v2_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp calib --scenario S0 --method check_v2 --seed 4
+
+# E00: 5 runs
+E00_S0_quality_v2_s0	PFL_DATASET=lgg python src/fl/fl_e00.py --scenario S0 --strategy quality_v2 --seed 0
+E00_S0_quality_v2_s1	PFL_DATASET=lgg python src/fl/fl_e00.py --scenario S0 --strategy quality_v2 --seed 1
+E00_S0_quality_v2_s2	PFL_DATASET=lgg python src/fl/fl_e00.py --scenario S0 --strategy quality_v2 --seed 2
+E00_S0_quality_v2_s3	PFL_DATASET=lgg python src/fl/fl_e00.py --scenario S0 --strategy quality_v2 --seed 3
+E00_S0_quality_v2_s4	PFL_DATASET=lgg python src/fl/fl_e00.py --scenario S0 --strategy quality_v2 --seed 4

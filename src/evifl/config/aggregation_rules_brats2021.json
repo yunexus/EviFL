@@ -1,0 +1,16 @@
+{
+  "min_admitted": 2,
+  "q_floor": 0.8414,
+  "q_floor_source": "S0 data, c_q=20, minimum score over 1000 sampled scorings per hospital (minimum over 6 hospitals)",
+  "updated_on": "2026-10-30",
+  "sim_thr": -0.1542,
+  "sim_window": 3,
+  "sim_need": 2,
+  "sim_source": "brats2021 calibration runs S0 check_v2 seeds 0/1/2/3/4: 5th percentile of 1500 (hospital x round) similarities",
+  "sim_false_penalty_rate": 0.0407,
+  "contrib_thr": -0.00572,
+  "contrib_window": 3,
+  "contrib_need": 2,
+  "contrib_source": "brats2021 calibration runs S0 check_v2, seeds 0-4: 5th percentile of 1500 (hospital x round) reference-set contributions",
+  "contrib_false_flag_rate": 0.024
+}

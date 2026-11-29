@@ -1,0 +1,10 @@
+# run-time folders (raw data, rebuildable caches, experiment outputs)
+data/
+work/
+results/
+figures/
+# build products
+src/evifl/he/seeded_prng/libseeded_prng.so
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,28 @@
+{
+  "frozen_on": "2026-10-27",
+  "mult_depth": 4,
+  "scale_bits": 50,
+  "enc_scale": 0.0078125,
+  "flood_noise_log2": 18.048,
+  "statistical_security": 30,
+  "decryption_noise_mode": "NOISE_FLOODING_DECRYPT",
+  "openfhe": "1.5.1",
+  "ring_dim": 32768,
+  "actual_log2_scale_packed": 118.0,
+  "worst_case": {
+    "c_q": 50,
+    "patient_slices": 88,
+    "blind_a_max": 1000,
+    "count_a_max": 1000,
+    "margin_bits": 1.0
+  },
+  "estimates": {
+    "all ones/Q quality aggregate": 14.196,
+    "all ones/M modality count": 15.012,
+    "random fake slice 1/Q quality aggregate": 16.231,
+    "random fake slice 1/M modality count": 17.048,
+    "random fake slice 2/Q quality aggregate": 15.543,
+    "random fake slice 2/M modality count": 16.357
+  },
+  "source": "src/evifl/tools/flood_calib.py"
+}

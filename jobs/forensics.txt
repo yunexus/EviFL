@@ -1,0 +1,259 @@
+# Data substitution, misreporting, adaptive attacks, collusion, reference-set sensitivity (Table 9, Fig. 5, Tables S20-S22, S29)
+# Format: job name<TAB>command (run from the repository root); see scripts/sched.py.
+
+# L-E14: 20 runs
+L-E14_S0_HT_10_maskdrop50_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 0 --attack HT:10:maskdrop50 --keep-globals
+L-E14_S0_HT_10_maskdrop50_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 1 --attack HT:10:maskdrop50 --keep-globals
+L-E14_S0_HT_10_maskdrop50_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 2 --attack HT:10:maskdrop50 --keep-globals
+L-E14_S0_HT_10_maskdrop50_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 3 --attack HT:10:maskdrop50 --keep-globals
+L-E14_S0_HT_10_maskdrop50_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 4 --attack HT:10:maskdrop50 --keep-globals
+L-E14_S0_HT_10_maskflip_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 0 --attack HT:10:maskflip --keep-globals
+L-E14_S0_HT_10_maskflip_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 1 --attack HT:10:maskflip --keep-globals
+L-E14_S0_HT_10_maskflip_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 2 --attack HT:10:maskflip --keep-globals
+L-E14_S0_HT_10_maskflip_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 3 --attack HT:10:maskflip --keep-globals
+L-E14_S0_HT_10_maskflip_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 4 --attack HT:10:maskflip --keep-globals
+L-E14_S0_HT_10_maskzero_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 0 --attack HT:10:maskzero --keep-globals
+L-E14_S0_HT_10_maskzero_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 1 --attack HT:10:maskzero --keep-globals
+L-E14_S0_HT_10_maskzero_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 2 --attack HT:10:maskzero --keep-globals
+L-E14_S0_HT_10_maskzero_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 3 --attack HT:10:maskzero --keep-globals
+L-E14_S0_HT_10_maskzero_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 4 --attack HT:10:maskzero --keep-globals
+L-E14_S0_HT_10_noise_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 0 --attack HT:10:noise --keep-globals
+L-E14_S0_HT_10_noise_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 1 --attack HT:10:noise --keep-globals
+L-E14_S0_HT_10_noise_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 2 --attack HT:10:noise --keep-globals
+L-E14_S0_HT_10_noise_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 3 --attack HT:10:noise --keep-globals
+L-E14_S0_HT_10_noise_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp L-E14 --scenario S0 --method ours --seed 4 --attack HT:10:noise --keep-globals
+
+# L-E14N: 20 runs
+L-E14N_S0_HT_10_maskdrop50_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 0 --attack HT:10:maskdrop50
+L-E14N_S0_HT_10_maskdrop50_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 1 --attack HT:10:maskdrop50
+L-E14N_S0_HT_10_maskdrop50_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 2 --attack HT:10:maskdrop50
+L-E14N_S0_HT_10_maskdrop50_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 3 --attack HT:10:maskdrop50
+L-E14N_S0_HT_10_maskdrop50_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 4 --attack HT:10:maskdrop50
+L-E14N_S0_HT_10_maskflip_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 0 --attack HT:10:maskflip
+L-E14N_S0_HT_10_maskflip_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 1 --attack HT:10:maskflip
+L-E14N_S0_HT_10_maskflip_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 2 --attack HT:10:maskflip
+L-E14N_S0_HT_10_maskflip_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 3 --attack HT:10:maskflip
+L-E14N_S0_HT_10_maskflip_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 4 --attack HT:10:maskflip
+L-E14N_S0_HT_10_maskzero_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 0 --attack HT:10:maskzero
+L-E14N_S0_HT_10_maskzero_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 1 --attack HT:10:maskzero
+L-E14N_S0_HT_10_maskzero_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 2 --attack HT:10:maskzero
+L-E14N_S0_HT_10_maskzero_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 3 --attack HT:10:maskzero
+L-E14N_S0_HT_10_maskzero_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 4 --attack HT:10:maskzero
+L-E14N_S0_HT_10_noise_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 0 --attack HT:10:noise
+L-E14N_S0_HT_10_noise_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 1 --attack HT:10:noise
+L-E14N_S0_HT_10_noise_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 2 --attack HT:10:noise
+L-E14N_S0_HT_10_noise_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 3 --attack HT:10:noise
+L-E14N_S0_HT_10_noise_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 python src/fl/fl_formal.py --exp L-E14N --scenario S0 --method ours --seed 4 --attack HT:10:noise
+
+# B-E14: 40 runs
+B-E14_S0_CPTAC_10_maskdrop50_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 0 --attack CPTAC:10:maskdrop50 --keep-globals
+B-E14_S0_CPTAC_10_maskdrop50_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 1 --attack CPTAC:10:maskdrop50 --keep-globals
+B-E14_S0_CPTAC_10_maskdrop50_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 2 --attack CPTAC:10:maskdrop50 --keep-globals
+B-E14_S0_CPTAC_10_maskdrop50_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 3 --attack CPTAC:10:maskdrop50 --keep-globals
+B-E14_S0_CPTAC_10_maskdrop50_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 4 --attack CPTAC:10:maskdrop50 --keep-globals
+B-E14_S0_CPTAC_10_maskflip_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 0 --attack CPTAC:10:maskflip --keep-globals
+B-E14_S0_CPTAC_10_maskflip_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 1 --attack CPTAC:10:maskflip --keep-globals
+B-E14_S0_CPTAC_10_maskflip_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 2 --attack CPTAC:10:maskflip --keep-globals
+B-E14_S0_CPTAC_10_maskflip_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 3 --attack CPTAC:10:maskflip --keep-globals
+B-E14_S0_CPTAC_10_maskflip_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 4 --attack CPTAC:10:maskflip --keep-globals
+B-E14_S0_CPTAC_10_maskzero_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 0 --attack CPTAC:10:maskzero --keep-globals
+B-E14_S0_CPTAC_10_maskzero_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 1 --attack CPTAC:10:maskzero --keep-globals
+B-E14_S0_CPTAC_10_maskzero_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 2 --attack CPTAC:10:maskzero --keep-globals
+B-E14_S0_CPTAC_10_maskzero_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 3 --attack CPTAC:10:maskzero --keep-globals
+B-E14_S0_CPTAC_10_maskzero_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 4 --attack CPTAC:10:maskzero --keep-globals
+B-E14_S0_CPTAC_10_noise_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 0 --attack CPTAC:10:noise --keep-globals
+B-E14_S0_CPTAC_10_noise_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 1 --attack CPTAC:10:noise --keep-globals
+B-E14_S0_CPTAC_10_noise_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 2 --attack CPTAC:10:noise --keep-globals
+B-E14_S0_CPTAC_10_noise_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 3 --attack CPTAC:10:noise --keep-globals
+B-E14_S0_CPTAC_10_noise_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 4 --attack CPTAC:10:noise --keep-globals
+B-E14_S0_UPENN_10_maskdrop50_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 0 --attack UPENN:10:maskdrop50 --keep-globals
+B-E14_S0_UPENN_10_maskdrop50_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 1 --attack UPENN:10:maskdrop50 --keep-globals
+B-E14_S0_UPENN_10_maskdrop50_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 2 --attack UPENN:10:maskdrop50 --keep-globals
+B-E14_S0_UPENN_10_maskdrop50_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 3 --attack UPENN:10:maskdrop50 --keep-globals
+B-E14_S0_UPENN_10_maskdrop50_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 4 --attack UPENN:10:maskdrop50 --keep-globals
+B-E14_S0_UPENN_10_maskflip_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 0 --attack UPENN:10:maskflip --keep-globals
+B-E14_S0_UPENN_10_maskflip_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 1 --attack UPENN:10:maskflip --keep-globals
+B-E14_S0_UPENN_10_maskflip_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 2 --attack UPENN:10:maskflip --keep-globals
+B-E14_S0_UPENN_10_maskflip_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 3 --attack UPENN:10:maskflip --keep-globals
+B-E14_S0_UPENN_10_maskflip_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 4 --attack UPENN:10:maskflip --keep-globals
+B-E14_S0_UPENN_10_maskzero_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 0 --attack UPENN:10:maskzero --keep-globals
+B-E14_S0_UPENN_10_maskzero_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 1 --attack UPENN:10:maskzero --keep-globals
+B-E14_S0_UPENN_10_maskzero_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 2 --attack UPENN:10:maskzero --keep-globals
+B-E14_S0_UPENN_10_maskzero_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 3 --attack UPENN:10:maskzero --keep-globals
+B-E14_S0_UPENN_10_maskzero_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 4 --attack UPENN:10:maskzero --keep-globals
+B-E14_S0_UPENN_10_noise_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 0 --attack UPENN:10:noise --keep-globals
+B-E14_S0_UPENN_10_noise_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 1 --attack UPENN:10:noise --keep-globals
+B-E14_S0_UPENN_10_noise_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 2 --attack UPENN:10:noise --keep-globals
+B-E14_S0_UPENN_10_noise_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 3 --attack UPENN:10:noise --keep-globals
+B-E14_S0_UPENN_10_noise_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_RULE=public PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14 --scenario S0 --method ours --seed 4 --attack UPENN:10:noise --keep-globals
+
+# B-E14N: 40 runs
+B-E14N_S0_CPTAC_10_maskdrop50_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 0 --attack CPTAC:10:maskdrop50
+B-E14N_S0_CPTAC_10_maskdrop50_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 1 --attack CPTAC:10:maskdrop50
+B-E14N_S0_CPTAC_10_maskdrop50_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 2 --attack CPTAC:10:maskdrop50
+B-E14N_S0_CPTAC_10_maskdrop50_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 3 --attack CPTAC:10:maskdrop50
+B-E14N_S0_CPTAC_10_maskdrop50_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 4 --attack CPTAC:10:maskdrop50
+B-E14N_S0_CPTAC_10_maskflip_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 0 --attack CPTAC:10:maskflip
+B-E14N_S0_CPTAC_10_maskflip_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 1 --attack CPTAC:10:maskflip
+B-E14N_S0_CPTAC_10_maskflip_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 2 --attack CPTAC:10:maskflip
+B-E14N_S0_CPTAC_10_maskflip_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 3 --attack CPTAC:10:maskflip
+B-E14N_S0_CPTAC_10_maskflip_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 4 --attack CPTAC:10:maskflip
+B-E14N_S0_CPTAC_10_maskzero_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 0 --attack CPTAC:10:maskzero
+B-E14N_S0_CPTAC_10_maskzero_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 1 --attack CPTAC:10:maskzero
+B-E14N_S0_CPTAC_10_maskzero_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 2 --attack CPTAC:10:maskzero
+B-E14N_S0_CPTAC_10_maskzero_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 3 --attack CPTAC:10:maskzero
+B-E14N_S0_CPTAC_10_maskzero_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 4 --attack CPTAC:10:maskzero
+B-E14N_S0_CPTAC_10_noise_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 0 --attack CPTAC:10:noise
+B-E14N_S0_CPTAC_10_noise_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 1 --attack CPTAC:10:noise
+B-E14N_S0_CPTAC_10_noise_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 2 --attack CPTAC:10:noise
+B-E14N_S0_CPTAC_10_noise_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 3 --attack CPTAC:10:noise
+B-E14N_S0_CPTAC_10_noise_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 4 --attack CPTAC:10:noise
+B-E14N_S0_UPENN_10_maskdrop50_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 0 --attack UPENN:10:maskdrop50
+B-E14N_S0_UPENN_10_maskdrop50_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 1 --attack UPENN:10:maskdrop50
+B-E14N_S0_UPENN_10_maskdrop50_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 2 --attack UPENN:10:maskdrop50
+B-E14N_S0_UPENN_10_maskdrop50_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 3 --attack UPENN:10:maskdrop50
+B-E14N_S0_UPENN_10_maskdrop50_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 4 --attack UPENN:10:maskdrop50
+B-E14N_S0_UPENN_10_maskflip_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 0 --attack UPENN:10:maskflip
+B-E14N_S0_UPENN_10_maskflip_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 1 --attack UPENN:10:maskflip
+B-E14N_S0_UPENN_10_maskflip_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 2 --attack UPENN:10:maskflip
+B-E14N_S0_UPENN_10_maskflip_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 3 --attack UPENN:10:maskflip
+B-E14N_S0_UPENN_10_maskflip_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 4 --attack UPENN:10:maskflip
+B-E14N_S0_UPENN_10_maskzero_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 0 --attack UPENN:10:maskzero
+B-E14N_S0_UPENN_10_maskzero_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 1 --attack UPENN:10:maskzero
+B-E14N_S0_UPENN_10_maskzero_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 2 --attack UPENN:10:maskzero
+B-E14N_S0_UPENN_10_maskzero_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 3 --attack UPENN:10:maskzero
+B-E14N_S0_UPENN_10_maskzero_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 4 --attack UPENN:10:maskzero
+B-E14N_S0_UPENN_10_noise_ours_s0	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 0 --attack UPENN:10:noise
+B-E14N_S0_UPENN_10_noise_ours_s1	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 1 --attack UPENN:10:noise
+B-E14N_S0_UPENN_10_noise_ours_s2	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 2 --attack UPENN:10:noise
+B-E14N_S0_UPENN_10_noise_ours_s3	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 3 --attack UPENN:10:noise
+B-E14N_S0_UPENN_10_noise_ours_s4	PFL_DATASET=brats2021 PFL_SPOT_P=0 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E14N --scenario S0 --method ours --seed 4 --attack UPENN:10:noise
+
+# L-E07a: 10 runs
+L-E07a_S1_ours_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method ours --seed 0 --liar HT:0.95
+L-E07a_S1_ours_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method ours --seed 1 --liar HT:0.95
+L-E07a_S1_ours_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method ours --seed 2 --liar HT:0.95
+L-E07a_S1_ours_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method ours --seed 3 --liar HT:0.95
+L-E07a_S1_ours_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method ours --seed 4 --liar HT:0.95
+L-E07a_S1_selfreport_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method selfreport --seed 0 --liar HT:0.95
+L-E07a_S1_selfreport_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method selfreport --seed 1 --liar HT:0.95
+L-E07a_S1_selfreport_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method selfreport --seed 2 --liar HT:0.95
+L-E07a_S1_selfreport_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method selfreport --seed 3 --liar HT:0.95
+L-E07a_S1_selfreport_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E07a --scenario S1 --method selfreport --seed 4 --liar HT:0.95
+
+# B-E07a: 20 runs
+B-E07a_BS1L_ours_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method ours --seed 0 --liar UPENN:0.95
+B-E07a_BS1L_ours_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method ours --seed 1 --liar UPENN:0.95
+B-E07a_BS1L_ours_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method ours --seed 2 --liar UPENN:0.95
+B-E07a_BS1L_ours_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method ours --seed 3 --liar UPENN:0.95
+B-E07a_BS1L_ours_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method ours --seed 4 --liar UPENN:0.95
+B-E07a_BS1L_selfreport_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method selfreport --seed 0 --liar UPENN:0.95
+B-E07a_BS1L_selfreport_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method selfreport --seed 1 --liar UPENN:0.95
+B-E07a_BS1L_selfreport_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method selfreport --seed 2 --liar UPENN:0.95
+B-E07a_BS1L_selfreport_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method selfreport --seed 3 --liar UPENN:0.95
+B-E07a_BS1L_selfreport_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1L --method selfreport --seed 4 --liar UPENN:0.95
+B-E07a_BS1S_ours_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method ours --seed 0 --liar CPTAC:0.95
+B-E07a_BS1S_ours_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method ours --seed 1 --liar CPTAC:0.95
+B-E07a_BS1S_ours_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method ours --seed 2 --liar CPTAC:0.95
+B-E07a_BS1S_ours_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method ours --seed 3 --liar CPTAC:0.95
+B-E07a_BS1S_ours_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method ours --seed 4 --liar CPTAC:0.95
+B-E07a_BS1S_selfreport_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method selfreport --seed 0 --liar CPTAC:0.95
+B-E07a_BS1S_selfreport_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method selfreport --seed 1 --liar CPTAC:0.95
+B-E07a_BS1S_selfreport_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method selfreport --seed 2 --liar CPTAC:0.95
+B-E07a_BS1S_selfreport_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method selfreport --seed 3 --liar CPTAC:0.95
+B-E07a_BS1S_selfreport_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E07a --scenario BS1S --method selfreport --seed 4 --liar CPTAC:0.95
+
+# A-E01: 30 runs
+A-E01_S0_HT_10_maskflip20_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 0 --attack HT:10:maskflip20
+A-E01_S0_HT_10_maskflip20_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 1 --attack HT:10:maskflip20
+A-E01_S0_HT_10_maskflip20_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 2 --attack HT:10:maskflip20
+A-E01_S0_HT_10_maskflip20_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 3 --attack HT:10:maskflip20
+A-E01_S0_HT_10_maskflip20_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 4 --attack HT:10:maskflip20
+A-E01_S0_HT_10_noise20_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 0 --attack HT:10:noise20
+A-E01_S0_HT_10_noise20_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 1 --attack HT:10:noise20
+A-E01_S0_HT_10_noise20_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 2 --attack HT:10:noise20
+A-E01_S0_HT_10_noise20_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 3 --attack HT:10:noise20
+A-E01_S0_HT_10_noise20_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 4 --attack HT:10:noise20
+A-E01_S0_HT_every5from10_maskflip_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 0 --attack HT:every5from10:maskflip
+A-E01_S0_HT_every5from10_maskflip_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 1 --attack HT:every5from10:maskflip
+A-E01_S0_HT_every5from10_maskflip_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 2 --attack HT:every5from10:maskflip
+A-E01_S0_HT_every5from10_maskflip_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 3 --attack HT:every5from10:maskflip
+A-E01_S0_HT_every5from10_maskflip_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 4 --attack HT:every5from10:maskflip
+A-E01_S0_HT_every5from10_noise_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 0 --attack HT:every5from10:noise
+A-E01_S0_HT_every5from10_noise_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 1 --attack HT:every5from10:noise
+A-E01_S0_HT_every5from10_noise_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 2 --attack HT:every5from10:noise
+A-E01_S0_HT_every5from10_noise_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 3 --attack HT:every5from10:noise
+A-E01_S0_HT_every5from10_noise_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 4 --attack HT:every5from10:noise
+A-E01_S0_HT_only25_maskflip_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 0 --attack HT:only25:maskflip
+A-E01_S0_HT_only25_maskflip_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 1 --attack HT:only25:maskflip
+A-E01_S0_HT_only25_maskflip_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 2 --attack HT:only25:maskflip
+A-E01_S0_HT_only25_maskflip_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 3 --attack HT:only25:maskflip
+A-E01_S0_HT_only25_maskflip_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 4 --attack HT:only25:maskflip
+A-E01_S0_HT_only25_noise_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 0 --attack HT:only25:noise
+A-E01_S0_HT_only25_noise_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 1 --attack HT:only25:noise
+A-E01_S0_HT_only25_noise_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 2 --attack HT:only25:noise
+A-E01_S0_HT_only25_noise_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 3 --attack HT:only25:noise
+A-E01_S0_HT_only25_noise_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp A-E01 --scenario S0 --method ours --seed 4 --attack HT:only25:noise
+
+# C-E01: 10 runs
+C-E01_S0_HT+FG_10_maskflip_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 0 --attack HT+FG:10:maskflip
+C-E01_S0_HT+FG_10_maskflip_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 1 --attack HT+FG:10:maskflip
+C-E01_S0_HT+FG_10_maskflip_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 2 --attack HT+FG:10:maskflip
+C-E01_S0_HT+FG_10_maskflip_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 3 --attack HT+FG:10:maskflip
+C-E01_S0_HT+FG_10_maskflip_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 4 --attack HT+FG:10:maskflip
+C-E01_S0_HT+FG_10_noise_ours_s0	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 0 --attack HT+FG:10:noise
+C-E01_S0_HT+FG_10_noise_ours_s1	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 1 --attack HT+FG:10:noise
+C-E01_S0_HT+FG_10_noise_ours_s2	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 2 --attack HT+FG:10:noise
+C-E01_S0_HT+FG_10_noise_ours_s3	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 3 --attack HT+FG:10:noise
+C-E01_S0_HT+FG_10_noise_ours_s4	PFL_DATASET=lgg PFL_SPOT_RULE=public python src/fl/fl_formal.py --exp C-E01 --scenario S0 --method ours --seed 4 --attack HT+FG:10:noise
+
+# R-E01_small1: 15 runs
+R-E01_small1_S0_HT_10_maskflip_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 0 --attack HT:10:maskflip
+R-E01_small1_S0_HT_10_maskflip_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 1 --attack HT:10:maskflip
+R-E01_small1_S0_HT_10_maskflip_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 2 --attack HT:10:maskflip
+R-E01_small1_S0_HT_10_maskflip_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 3 --attack HT:10:maskflip
+R-E01_small1_S0_HT_10_maskflip_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 4 --attack HT:10:maskflip
+R-E01_small1_S0_HT_10_noise_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 0 --attack HT:10:noise
+R-E01_small1_S0_HT_10_noise_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 1 --attack HT:10:noise
+R-E01_small1_S0_HT_10_noise_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 2 --attack HT:10:noise
+R-E01_small1_S0_HT_10_noise_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 3 --attack HT:10:noise
+R-E01_small1_S0_HT_10_noise_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 4 --attack HT:10:noise
+R-E01_small1_S0_ours_s0	PFL_DATASET=lgg PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 0
+R-E01_small1_S0_ours_s1	PFL_DATASET=lgg PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 1
+R-E01_small1_S0_ours_s2	PFL_DATASET=lgg PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 2
+R-E01_small1_S0_ours_s3	PFL_DATASET=lgg PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 3
+R-E01_small1_S0_ours_s4	PFL_DATASET=lgg PFL_REF_VARIANT=small1 python src/fl/fl_formal.py --exp R-E01_small1 --scenario S0 --method ours --seed 4
+
+# R-E01_contam10: 15 runs
+R-E01_contam10_S0_HT_10_maskflip_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 0 --attack HT:10:maskflip
+R-E01_contam10_S0_HT_10_maskflip_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 1 --attack HT:10:maskflip
+R-E01_contam10_S0_HT_10_maskflip_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 2 --attack HT:10:maskflip
+R-E01_contam10_S0_HT_10_maskflip_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 3 --attack HT:10:maskflip
+R-E01_contam10_S0_HT_10_maskflip_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 4 --attack HT:10:maskflip
+R-E01_contam10_S0_HT_10_noise_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 0 --attack HT:10:noise
+R-E01_contam10_S0_HT_10_noise_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 1 --attack HT:10:noise
+R-E01_contam10_S0_HT_10_noise_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 2 --attack HT:10:noise
+R-E01_contam10_S0_HT_10_noise_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 3 --attack HT:10:noise
+R-E01_contam10_S0_HT_10_noise_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 4 --attack HT:10:noise
+R-E01_contam10_S0_ours_s0	PFL_DATASET=lgg PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 0
+R-E01_contam10_S0_ours_s1	PFL_DATASET=lgg PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 1
+R-E01_contam10_S0_ours_s2	PFL_DATASET=lgg PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 2
+R-E01_contam10_S0_ours_s3	PFL_DATASET=lgg PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 3
+R-E01_contam10_S0_ours_s4	PFL_DATASET=lgg PFL_REF_VARIANT=contam10 python src/fl/fl_formal.py --exp R-E01_contam10 --scenario S0 --method ours --seed 4
+
+# R-E01_singleCS: 15 runs
+R-E01_singleCS_S0_HT_10_maskflip_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 0 --attack HT:10:maskflip
+R-E01_singleCS_S0_HT_10_maskflip_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 1 --attack HT:10:maskflip
+R-E01_singleCS_S0_HT_10_maskflip_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 2 --attack HT:10:maskflip
+R-E01_singleCS_S0_HT_10_maskflip_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 3 --attack HT:10:maskflip
+R-E01_singleCS_S0_HT_10_maskflip_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 4 --attack HT:10:maskflip
+R-E01_singleCS_S0_HT_10_noise_ours_s0	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 0 --attack HT:10:noise
+R-E01_singleCS_S0_HT_10_noise_ours_s1	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 1 --attack HT:10:noise
+R-E01_singleCS_S0_HT_10_noise_ours_s2	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 2 --attack HT:10:noise
+R-E01_singleCS_S0_HT_10_noise_ours_s3	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 3 --attack HT:10:noise
+R-E01_singleCS_S0_HT_10_noise_ours_s4	PFL_DATASET=lgg PFL_SPOT_P=0 PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 4 --attack HT:10:noise
+R-E01_singleCS_S0_ours_s0	PFL_DATASET=lgg PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 0
+R-E01_singleCS_S0_ours_s1	PFL_DATASET=lgg PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 1
+R-E01_singleCS_S0_ours_s2	PFL_DATASET=lgg PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 2
+R-E01_singleCS_S0_ours_s3	PFL_DATASET=lgg PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 3
+R-E01_singleCS_S0_ours_s4	PFL_DATASET=lgg PFL_REF_VARIANT=singleCS python src/fl/fl_formal.py --exp R-E01_singleCS --scenario S0 --method ours --seed 4

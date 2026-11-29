@@ -1,0 +1,168 @@
+# Ablations (Table 7, Tables S12-S14, S30) and the late non-update fix (Table S26)
+# Format: job name<TAB>command (run from the repository root); see scripts/sched.py.
+
+# L-E13: 100 runs
+L-E13_S1_ours_combo_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_combo --seed 0
+L-E13_S1_ours_combo_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_combo --seed 1
+L-E13_S1_ours_combo_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_combo --seed 2
+L-E13_S1_ours_combo_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_combo --seed 3
+L-E13_S1_ours_combo_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_combo --seed 4
+L-E13_S1_ours_drop_brightness_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_brightness --seed 0
+L-E13_S1_ours_drop_brightness_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_brightness --seed 1
+L-E13_S1_ours_drop_brightness_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_brightness --seed 2
+L-E13_S1_ours_drop_brightness_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_brightness --seed 3
+L-E13_S1_ours_drop_brightness_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_brightness --seed 4
+L-E13_S1_ours_drop_completeness_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_completeness --seed 0
+L-E13_S1_ours_drop_completeness_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_completeness --seed 1
+L-E13_S1_ours_drop_completeness_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_completeness --seed 2
+L-E13_S1_ours_drop_completeness_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_completeness --seed 3
+L-E13_S1_ours_drop_completeness_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_completeness --seed 4
+L-E13_S1_ours_drop_contrast_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_contrast --seed 0
+L-E13_S1_ours_drop_contrast_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_contrast --seed 1
+L-E13_S1_ours_drop_contrast_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_contrast --seed 2
+L-E13_S1_ours_drop_contrast_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_contrast --seed 3
+L-E13_S1_ours_drop_contrast_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_contrast --seed 4
+L-E13_S1_ours_drop_noise_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_noise --seed 0
+L-E13_S1_ours_drop_noise_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_noise --seed 1
+L-E13_S1_ours_drop_noise_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_noise --seed 2
+L-E13_S1_ours_drop_noise_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_noise --seed 3
+L-E13_S1_ours_drop_noise_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_noise --seed 4
+L-E13_S1_ours_drop_sharpness_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_sharpness --seed 0
+L-E13_S1_ours_drop_sharpness_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_sharpness --seed 1
+L-E13_S1_ours_drop_sharpness_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_sharpness --seed 2
+L-E13_S1_ours_drop_sharpness_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_sharpness --seed 3
+L-E13_S1_ours_drop_sharpness_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_drop_sharpness --seed 4
+L-E13_S1_ours_fixed_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_fixed --seed 0
+L-E13_S1_ours_fixed_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_fixed --seed 1
+L-E13_S1_ours_fixed_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_fixed --seed 2
+L-E13_S1_ours_fixed_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_fixed --seed 3
+L-E13_S1_ours_fixed_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_fixed --seed 4
+L-E13_S1_ours_integrity_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_integrity --seed 0
+L-E13_S1_ours_integrity_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_integrity --seed 1
+L-E13_S1_ours_integrity_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_integrity --seed 2
+L-E13_S1_ours_integrity_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_integrity --seed 3
+L-E13_S1_ours_integrity_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_integrity --seed 4
+L-E13_S1_ours_nocons_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nocons --seed 0
+L-E13_S1_ours_nocons_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nocons --seed 1
+L-E13_S1_ours_nocons_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nocons --seed 2
+L-E13_S1_ours_nocons_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nocons --seed 3
+L-E13_S1_ours_nocons_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nocons --seed 4
+L-E13_S1_ours_nofloor_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nofloor --seed 0
+L-E13_S1_ours_nofloor_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nofloor --seed 1
+L-E13_S1_ours_nofloor_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nofloor --seed 2
+L-E13_S1_ours_nofloor_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nofloor --seed 3
+L-E13_S1_ours_nofloor_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S1 --method ours_nofloor --seed 4
+L-E13_S2_ours_combo_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_combo --seed 0
+L-E13_S2_ours_combo_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_combo --seed 1
+L-E13_S2_ours_combo_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_combo --seed 2
+L-E13_S2_ours_combo_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_combo --seed 3
+L-E13_S2_ours_combo_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_combo --seed 4
+L-E13_S2_ours_drop_brightness_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_brightness --seed 0
+L-E13_S2_ours_drop_brightness_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_brightness --seed 1
+L-E13_S2_ours_drop_brightness_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_brightness --seed 2
+L-E13_S2_ours_drop_brightness_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_brightness --seed 3
+L-E13_S2_ours_drop_brightness_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_brightness --seed 4
+L-E13_S2_ours_drop_completeness_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_completeness --seed 0
+L-E13_S2_ours_drop_completeness_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_completeness --seed 1
+L-E13_S2_ours_drop_completeness_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_completeness --seed 2
+L-E13_S2_ours_drop_completeness_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_completeness --seed 3
+L-E13_S2_ours_drop_completeness_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_completeness --seed 4
+L-E13_S2_ours_drop_contrast_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_contrast --seed 0
+L-E13_S2_ours_drop_contrast_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_contrast --seed 1
+L-E13_S2_ours_drop_contrast_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_contrast --seed 2
+L-E13_S2_ours_drop_contrast_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_contrast --seed 3
+L-E13_S2_ours_drop_contrast_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_contrast --seed 4
+L-E13_S2_ours_drop_noise_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_noise --seed 0
+L-E13_S2_ours_drop_noise_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_noise --seed 1
+L-E13_S2_ours_drop_noise_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_noise --seed 2
+L-E13_S2_ours_drop_noise_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_noise --seed 3
+L-E13_S2_ours_drop_noise_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_noise --seed 4
+L-E13_S2_ours_drop_sharpness_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_sharpness --seed 0
+L-E13_S2_ours_drop_sharpness_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_sharpness --seed 1
+L-E13_S2_ours_drop_sharpness_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_sharpness --seed 2
+L-E13_S2_ours_drop_sharpness_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_sharpness --seed 3
+L-E13_S2_ours_drop_sharpness_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_drop_sharpness --seed 4
+L-E13_S2_ours_fixed_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_fixed --seed 0
+L-E13_S2_ours_fixed_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_fixed --seed 1
+L-E13_S2_ours_fixed_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_fixed --seed 2
+L-E13_S2_ours_fixed_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_fixed --seed 3
+L-E13_S2_ours_fixed_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_fixed --seed 4
+L-E13_S2_ours_integrity_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_integrity --seed 0
+L-E13_S2_ours_integrity_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_integrity --seed 1
+L-E13_S2_ours_integrity_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_integrity --seed 2
+L-E13_S2_ours_integrity_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_integrity --seed 3
+L-E13_S2_ours_integrity_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_integrity --seed 4
+L-E13_S2_ours_nocons_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nocons --seed 0
+L-E13_S2_ours_nocons_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nocons --seed 1
+L-E13_S2_ours_nocons_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nocons --seed 2
+L-E13_S2_ours_nocons_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nocons --seed 3
+L-E13_S2_ours_nocons_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nocons --seed 4
+L-E13_S2_ours_nofloor_s0	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nofloor --seed 0
+L-E13_S2_ours_nofloor_s1	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nofloor --seed 1
+L-E13_S2_ours_nofloor_s2	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nofloor --seed 2
+L-E13_S2_ours_nofloor_s3	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nofloor --seed 3
+L-E13_S2_ours_nofloor_s4	PFL_DATASET=lgg python src/fl/fl_formal.py --exp L-E13 --scenario S2 --method ours_nofloor --seed 4
+
+# B-E13: 50 runs
+B-E13_BS1L_ours_combo_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_combo --seed 0
+B-E13_BS1L_ours_combo_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_combo --seed 1
+B-E13_BS1L_ours_combo_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_combo --seed 2
+B-E13_BS1L_ours_combo_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_combo --seed 3
+B-E13_BS1L_ours_combo_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_combo --seed 4
+B-E13_BS1L_ours_fixed_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_fixed --seed 0
+B-E13_BS1L_ours_fixed_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_fixed --seed 1
+B-E13_BS1L_ours_fixed_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_fixed --seed 2
+B-E13_BS1L_ours_fixed_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_fixed --seed 3
+B-E13_BS1L_ours_fixed_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_fixed --seed 4
+B-E13_BS1L_ours_integrity_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_integrity --seed 0
+B-E13_BS1L_ours_integrity_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_integrity --seed 1
+B-E13_BS1L_ours_integrity_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_integrity --seed 2
+B-E13_BS1L_ours_integrity_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_integrity --seed 3
+B-E13_BS1L_ours_integrity_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_integrity --seed 4
+B-E13_BS1L_ours_nocons_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nocons --seed 0
+B-E13_BS1L_ours_nocons_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nocons --seed 1
+B-E13_BS1L_ours_nocons_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nocons --seed 2
+B-E13_BS1L_ours_nocons_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nocons --seed 3
+B-E13_BS1L_ours_nocons_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nocons --seed 4
+B-E13_BS1L_ours_nofloor_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nofloor --seed 0
+B-E13_BS1L_ours_nofloor_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nofloor --seed 1
+B-E13_BS1L_ours_nofloor_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nofloor --seed 2
+B-E13_BS1L_ours_nofloor_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nofloor --seed 3
+B-E13_BS1L_ours_nofloor_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS1L --method ours_nofloor --seed 4
+B-E13_BS2_ours_combo_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_combo --seed 0
+B-E13_BS2_ours_combo_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_combo --seed 1
+B-E13_BS2_ours_combo_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_combo --seed 2
+B-E13_BS2_ours_combo_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_combo --seed 3
+B-E13_BS2_ours_combo_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_combo --seed 4
+B-E13_BS2_ours_fixed_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_fixed --seed 0
+B-E13_BS2_ours_fixed_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_fixed --seed 1
+B-E13_BS2_ours_fixed_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_fixed --seed 2
+B-E13_BS2_ours_fixed_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_fixed --seed 3
+B-E13_BS2_ours_fixed_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_fixed --seed 4
+B-E13_BS2_ours_integrity_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_integrity --seed 0
+B-E13_BS2_ours_integrity_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_integrity --seed 1
+B-E13_BS2_ours_integrity_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_integrity --seed 2
+B-E13_BS2_ours_integrity_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_integrity --seed 3
+B-E13_BS2_ours_integrity_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_integrity --seed 4
+B-E13_BS2_ours_nocons_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nocons --seed 0
+B-E13_BS2_ours_nocons_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nocons --seed 1
+B-E13_BS2_ours_nocons_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nocons --seed 2
+B-E13_BS2_ours_nocons_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nocons --seed 3
+B-E13_BS2_ours_nocons_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nocons --seed 4
+B-E13_BS2_ours_nofloor_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nofloor --seed 0
+B-E13_BS2_ours_nofloor_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nofloor --seed 1
+B-E13_BS2_ours_nofloor_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nofloor --seed 2
+B-E13_BS2_ours_nofloor_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nofloor --seed 3
+B-E13_BS2_ours_nofloor_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13 --scenario BS2 --method ours_nofloor --seed 4
+
+# B-E13F: 10 runs
+B-E13F_BS1L_ours_floorfix_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BS1L --method ours_floorfix --seed 0
+B-E13F_BS1L_ours_floorfix_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BS1L --method ours_floorfix --seed 1
+B-E13F_BS1L_ours_floorfix_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BS1L --method ours_floorfix --seed 2
+B-E13F_BS1L_ours_floorfix_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BS1L --method ours_floorfix --seed 3
+B-E13F_BS1L_ours_floorfix_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BS1L --method ours_floorfix --seed 4
+B-E13F_BSLab_ours_floorfix_s0	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BSLab --method ours_floorfix --seed 0
+B-E13F_BSLab_ours_floorfix_s1	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BSLab --method ours_floorfix --seed 1
+B-E13F_BSLab_ours_floorfix_s2	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BSLab --method ours_floorfix --seed 2
+B-E13F_BSLab_ours_floorfix_s3	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BSLab --method ours_floorfix --seed 3
+B-E13F_BSLab_ours_floorfix_s4	PFL_DATASET=brats2021 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python src/fl/fl_formal.py --exp B-E13F --scenario BSLab --method ours_floorfix --seed 4

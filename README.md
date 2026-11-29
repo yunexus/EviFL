@@ -196,4 +196,4 @@ If you use this code, please cite the paper (citation to be added after publicat
 ## License
 
 MIT License (see `LICENSE`). `src/evifl/he/seeded_prng/include/utils/prng/prng.h` is part of OpenFHE and is distributed
-under the BSD 2-Clause License stated in that file.
+under the BSD 2-Clause License stated in that file (see `THIRD_PARTY_NOTICES.md`).
